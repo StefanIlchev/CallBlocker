@@ -19,14 +19,14 @@ minSdk = "28"
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version = "1.13.0" }
 
 # https://mvnrepository.com/artifact/androidx.compose.material3/material3
-androidx-compose-material3 = { module = "androidx.compose.material3:material3", version = "1.4.0" }
+androidx-compose-material3 = { module = "androidx.compose.material3:material3", version = "1.5.0" }
 
 # https://mvnrepository.com/artifact/androidx.compose.material/material-icons-core
 androidx-compose-material-icons = { module = "androidx.compose.material:material-icons-core", version = "1.7.8" }
 
 # https://mvnrepository.com/artifact/androidx.compose.ui/ui
-androidx-compose-ui = { module = "androidx.compose.ui:ui", version = "1.12.1" }
-androidx-compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview", version = "1.12.1" }
+androidx-compose-ui = { module = "androidx.compose.ui:ui", version = "1.13.0" }
+androidx-compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview", version = "1.13.0" }
 
 # https://mvnrepository.com/artifact/com.mikepenz/aboutlibraries-compose-m3
 aboutlibraries = { module = "com.mikepenz:aboutlibraries-compose-m3", version = "15.3.0" }
@@ -46,8 +46,8 @@ test-junit = { module = "junit:junit", version = "4.13.2" }
 [plugins]
 
 # https://mvnrepository.com/artifact/com.android.tools.build/gradle
-android-application = { id = "com.android.application", version = "9.5.1" }
-android-library = { id = "com.android.library", version = "9.5.1" }
+android-application = { id = "com.android.application", version = "9.5.3" }
+android-library = { id = "com.android.library", version = "9.5.3" }
 
 # https://mvnrepository.com/artifact/org.jetbrains.kotlin.plugin.compose/org.jetbrains.kotlin.plugin.compose.gradle.plugin
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version = "2.4.21" }

@@ -11,7 +11,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Button
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -35,7 +34,6 @@ import stef40.base.tryStartActivity
 import stef40.base.tryStartForegroundService
 import stef40.base.usableUpdateServiceType
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AboutScreen(appName: String, onBack: () -> Unit) {
 	Scaffold(
