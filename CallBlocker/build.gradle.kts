@@ -20,12 +20,15 @@ android {
 	buildToolsVersion = libs.versions.buildToolsVersion.get()
 
 	compileSdk {
-		version = release(libs.versions.compileSdk.get().toInt())
+		val parts = libs.versions.compileSdk.get().split('.')
+		version = release(parts[0].toInt()) {
+			parts.getOrNull(1)?.toInt()?.let { minorApiLevel = it }
+		}
 	}
 
 	defaultConfig {
 		minSdk = libs.versions.minSdk.get().toInt()
-		targetSdk = compileSdk
+		targetSdk = libs.versions.compileSdk.get().split('.')[0].toInt()
 		versionCode = (getPropertyValue("version.code") ?: libs.versions.versionCode.get()).toInt()
 		versionName = getPropertyValue("version.name") ?: "$versionCode"
 		testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
